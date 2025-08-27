@@ -1,12 +1,16 @@
 html,
 body,
-div#root {
+div#root,
+.main-page {
   margin: 0;
   padding: 0;
   height: 100%;
 }
 
 header {
+  margin: 0;
+    padding: 0;
+
 }
 
 /* Main Page */
@@ -19,6 +23,10 @@ header {
   background-repeat: no-repeat;
 }
 
+.main-page--title {
+    margin: 0;
+    padding: 0;
+}
 @media (max-width: 1080px) and (min-width: 2340px) {
   .main-page {
     width: 95%;
